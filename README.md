@@ -6,6 +6,10 @@ This project is an interactive Power BI dashboard designed to analyze Blinkit's 
 
 The dashboard provides an overview of sales performance across different product categories, outlet types, outlet locations, and customer ratings.
 
+## 🔗 Live Power BI Dashboard
+
+👉 **[View the Interactive Power BI Dashboard](https://app.powerbi.com/links/LrT1YCA9Ln?ctid=9206f595-4edd-4d55-b874-c330b03c51d7&pbi_source=linkShare)**
+
 ## ❓ Problem Statement
 
 Blinkit needs an effective way to analyze its grocery sales data and understand the factors influencing business performance.
@@ -101,8 +105,6 @@ Blinkit-Sales-Analysis-PowerBI/
 ## 📚 Learning Reference
 
 This project was completed as a hands-on Power BI learning project based on a tutorial by Data Tutorials.
-
-**Tutorial:** Amazing Real Time Power BI Project | Start to End Analysis | Power BI For Beginners | Power BI 2024
 
 ## 👩‍💻 Author
 
